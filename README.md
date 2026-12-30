@@ -2,4 +2,7 @@
 
 Public test snapshots (APKs) published by Kodayn.
 
-Latest: `hesba-legacy-001` — Almizan legacy branch debug build (run 52725468394).
+| tag | app | size |
+| --- | --- | --- |
+| `hesabexpress-001` | Hesab Express (com.kodayn.hesabexpress.app) | 39,420,465 B |
+| `hesba-legacy-001` | Almizan legacy (com.almizan.app) | 39,420,532 B |
